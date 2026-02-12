@@ -1,7 +1,7 @@
 # Oiiii, eu sou o Lucas! 👋
 
 - 💻 Desenvolvedor em formação, com foco em React, Python, Java e PostgreSQL. 
-- 🎓 Estudante de Tecnologia da Informação na FAETERJ. />
+- 🎓 Estudante de Tecnologia da Informação na FAETERJ.
 - 🧠 Aprimorando conhecimentos em Qualidade de Software, integração de APIs e novas linguagens de programação.
 
 # 🛠 Tecnologias e Frameworks
